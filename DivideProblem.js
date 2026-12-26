@@ -1,3 +1,5 @@
+var Constants = require('./constants.js');
+
 // Main function / tool method
 function DivideProblem(num, rules) {
   var result = "";
@@ -10,7 +12,7 @@ function DivideProblem(num, rules) {
   }
 
   if (!result) {
-    result += num + " wasn't divisble by any N passed in. ";
+    result += num + Constants.MSG_NON_DIV;
   }
 
   return result.trim();
