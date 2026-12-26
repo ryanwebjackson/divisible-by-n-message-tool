@@ -1,4 +1,4 @@
-var Constants = require('./constants.js');
+var Constants = require('./Constants.js');
 
 // Main function / tool method
 function DivideProblem(num, rules) {
