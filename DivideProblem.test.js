@@ -1,5 +1,5 @@
 // Minimum versions: ECMAScript 5 (ES5), Node.js 0.12
-var Constants = require('./constants.js');
+var Constants = require('./Constants.js');
 
 var assert = require("assert");
 var execFileSync = require("child_process").execFileSync;
