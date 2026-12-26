@@ -3,7 +3,7 @@ function DivideProblem(num, rules) {
   var result = "";
 
   // Check the N-rules:
-  for (let i = 0; i < defaultRules.length; i++) {
+  for (var i = 0; i < defaultRules.length; i++) {
     if (num % defaultRules[i].n === 0) {
       result += defaultRules[i].message;
     }
