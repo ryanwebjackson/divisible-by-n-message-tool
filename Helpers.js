@@ -3,7 +3,7 @@ function trimEnd(str) {
 }
 
 var Helpers = {
-  trimEnd = trimEnd;
+  trimEnd: trimEnd
 }
 
 module.exports = Helpers;
