@@ -1,5 +1,8 @@
 name: Tests
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
 
 permissions:
   contents: read
@@ -16,4 +19,7 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
           package-manager-cache: false
+      - name: Check ES5 syntax
+        if: matrix.node == '24'
+        run: npx --yes eslint@8 --no-eslintrc --parser-options=ecmaVersion:5 "*.js"
       - run: node DivideProblem.test.js
