@@ -19,8 +19,8 @@ function DivideProblem(num, rules) {
 }
 
 var defaultRules = [
-  { n: 3, message: "Was divisble by 3." },
-  { n: 5, message: "Was divisble by 5." }
+  { n: 3, message: "First" },
+  { n: 5, message: "Second" }
 ];
 
 // Runner script
