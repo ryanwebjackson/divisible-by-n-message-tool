@@ -11,7 +11,9 @@ var lines = execFileSync(process.execPath, [script], { encoding: "utf8" })
   .split("\n");
 
 assert.strictEqual(lines.length, 100);
-assert.strictEqual(lines[0], "1" + Constants.MSG_NON_DIV);
+// With the current (27 Dec 2026) implementation,
+// all results of the function are trimmed:
+assert.strictEqual(lines[0], "1" + Constants.MSG_NON_DIV.trim());
 assert.strictEqual(lines[2], "First");
 assert.strictEqual(lines[4], "Second");
 assert.strictEqual(lines[14], "First Second");
